@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# This address moved to https://token-pet.yeongyu.me/
+Sitemap: https://token-pet.yeongyu.me/sitemap.xml
