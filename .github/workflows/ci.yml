@@ -1,0 +1,24 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  redirect-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: every page counts into G-7VBPGG6WB0 and moves to token-pet.brillianttiger.io
+        run: |
+          set -e
+          test "$(cat CNAME)" != ""
+          for f in $(git ls-files '*.html'); do
+            grep -q "gtag/js?id=G-7VBPGG6WB0" "$f" || { echo "$f: GA tag missing"; exit 1; }
+            grep -q "'config', 'G-7VBPGG6WB0'" "$f" || { echo "$f: GA config missing"; exit 1; }
+            grep -q "token-pet.brillianttiger.io" "$f" || { echo "$f: target token-pet.brillianttiger.io missing"; exit 1; }
+            grep -q "location.replace(to)" "$f" || { echo "$f: no redirect"; exit 1; }
+          done
+          echo ok

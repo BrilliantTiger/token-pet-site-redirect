@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# This address moved to https://token-pet.yeongyu.me/
-Sitemap: https://token-pet.yeongyu.me/sitemap.xml
+# This address moved to https://token-pet.brillianttiger.io/
+Sitemap: https://token-pet.brillianttiger.io/sitemap.xml

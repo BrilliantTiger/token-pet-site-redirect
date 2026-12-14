@@ -3,12 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moved to token-pet.yeongyu.me</title>
-<link rel="canonical" href="https://token-pet.yeongyu.me/a/">
-<meta http-equiv="refresh" content="0; url=https://token-pet.yeongyu.me/a/">
-<script>location.replace("https://token-pet.yeongyu.me" + location.pathname + location.search + location.hash);</script>
+<meta name="robots" content="noindex">
+<title>Moved to token-pet.brillianttiger.io</title>
+<link rel="canonical" href="https://token-pet.brillianttiger.io/">
+<script>
+(function () {
+  // Sends one page_view to the company GA property, then moves to the same path on the new address.
+  var path = location.pathname;
+  var to = (function (p) { return 'https://token-pet.brillianttiger.io' + p; })(path) + location.search + location.hash;
+  var done = false;
+  function go() { if (done) return; done = true; location.replace(to); }
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-7VBPGG6WB0', { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
+  gtag('event', 'page_view', { page_location: location.href, page_title: 'redirect', redirect_from: location.hostname + path, redirect_to: to, event_callback: go, event_timeout: 1200 });
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-7VBPGG6WB0';
+  s.onerror = go;
+  document.head.appendChild(s);
+  setTimeout(go, 1500);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://token-pet.brillianttiger.io/"></noscript>
+<style>body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Pretendard",sans-serif;margin:3rem auto;max-width:36rem;padding:0 1rem;color:#222}a{color:#c2410c}</style>
 </head>
 <body>
-<p>This site has moved to <a href="https://token-pet.yeongyu.me/a/">https://token-pet.yeongyu.me/a/</a>.</p>
+<p>This address moved to <a href="https://token-pet.brillianttiger.io/">https://token-pet.brillianttiger.io/</a>.</p>
 </body>
 </html>
